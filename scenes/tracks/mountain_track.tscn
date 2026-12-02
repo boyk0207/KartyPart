@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://6ifhh1nwprfv"]
+
+[ext_resource type="Script" uid="uid://we4ubon6s1rw" path="res://scripts/mountain_track.gd" id="1"]
+
+[node name="EditableTrack" type="Node3D" unique_id=2003244665]
+script = ExtResource("1")

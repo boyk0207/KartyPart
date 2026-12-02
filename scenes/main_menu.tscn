@@ -1,0 +1,44 @@
+[gd_scene format=3 uid="uid://cgfh65c7wqu6l"]
+
+[ext_resource type="Script" uid="uid://ce18frvq31hjh" path="res://scripts/main_menu.gd" id="1"]
+
+[node name="MainMenu" type="Control" unique_id=722608387]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1")
+
+[node name="Background" type="ColorRect" parent="." unique_id=708034151]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.06, 0.14, 0.26, 1)
+
+[node name="Center" type="CenterContainer" parent="." unique_id=1957415398]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Buttons" type="VBoxContainer" parent="Center" unique_id=1468291714]
+layout_mode = 2
+alignment = 1
+
+[node name="Title" type="Label" parent="Center/Buttons" unique_id=1653765727]
+layout_mode = 2
+theme_override_font_sizes/font_size = 48
+text = "KART PARTY!"
+horizontal_alignment = 1
+
+[node name="Subtitle" type="Label" parent="Center/Buttons" unique_id=1270374792]
+layout_mode = 2
+text = "Animal + Human Racers | Phase 1"
+horizontal_alignment = 1
